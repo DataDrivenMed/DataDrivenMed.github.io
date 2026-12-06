@@ -647,6 +647,28 @@
     });
   }
 
+  if (!byId("swim-05")) {
+    artifacts.push({
+      id: "swim-05",
+      title: "A Decade at 25 Meters: World Short-Course Swimming Championships, 2016–2026",
+      category: "swimming-science",
+      role: "Author and performance analyst",
+      summary: "Would a 2016 world champion still make the podium in 2026? I matched 34 individual events across six championships and compared the top eight finishers in each, so changes in the number of lanes would not distort the comparison. The interactive analysis shows where champions pulled away from the field, how starting reactions compared with medal margins, and which nations accounted for a growing share of medals.",
+      strategic: "Coaches can compare a swimmer’s time with both the winner and the rest of the final. Federations can track two distinct measures of international depth: how many nations reach finals and how many share the medals.",
+      skills: ["Sports analytics", "Longitudinal benchmarking", "Systems thinking"],
+      audience: ["Swimmers", "Coaches", "Swimming federations"],
+      tags: ["World Aquatics", "Short-course swimming", "Performance analytics"],
+      sourceFile: null,
+      liveUrl: "https://datadrivenmed.github.io/wc-short-course-2016-2026/",
+      liveLabel: "Explore the championship analysis",
+      evidenceType: "public",
+      evidenceStatus: "Published interactive analysis",
+      confidential: false,
+      premiumEvidence: true,
+      normalizedRecord: true
+    });
+  }
+
   if (!byId("swim-04")) {
     artifacts.push({
       id: "swim-04",
