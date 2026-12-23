@@ -407,6 +407,7 @@
 
     return (
       <main className="page-enter">
+        <window.MedicalEducationPortfolio.HomeFeature />
         <section className="hero-dark">
           <div className="container">
             <div className="hero-grid">
@@ -468,6 +469,7 @@
     ];
     return (
       <main className="page-enter">
+        <window.MedicalEducationPortfolio.Profile />
         <div className="about-dark-header"><div className="container"><div className="about-header-inner">
           <div className="about-portrait"><span className="initials">R P</span></div>
           <div className="about-hero-copy">
@@ -511,6 +513,7 @@
     }, []);
     return (
       <main className="page-enter">
+        <window.MedicalEducationPortfolio.Capabilities />
         <div className="cap-dark-header"><div className="container"><FinalEyebrow light>Capability Map</FinalEyebrow><h1>Twelve domains of<br/>academic health sciences capability.</h1><p>Each domain represents a documented body of work. The breadth is intentional: institutional strategy in academic health sciences crosses accreditation, analytics, AI governance, GME finance, research, medical education, workforce policy, faculty affairs, simulation, and professional scholarship.</p></div></div>
         <div className="cap-list"><div className="container">
           {window.CAPABILITIES.map(c => <a key={c.id} id={"cap-" + c.id} href={"#/library?cat=" + c.id} className="cap-row"><div className="num">{c.num}</div><div><h3>{c.title}</h3><div className="skills">{c.skills.slice(0,5).map(s => <span key={s} className={`tag ${finalSkillTone(s)}`}>{s}</span>)}</div></div><div className="desc">{c.short}</div><div className="right"><span className="go-label">View evidence</span><window.ArrowRight size={15} /></div></a>)}

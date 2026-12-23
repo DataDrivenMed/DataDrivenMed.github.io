@@ -122,6 +122,7 @@ function PatchedTopBar({ route }) {
 
   const navItems = [
     { to: "/", label: "Home", mobileLabel: "Home", desc: "Return to the executive portfolio landing page." },
+    { to: "/medical-education", label: "Medical Education", mobileLabel: "Medical Education Framework", desc: "Assessment, program evaluation, accreditation, and educational informatics across the physician continuum." },
     { to: "/about", label: "Profile", mobileLabel: "Executive Profile", desc: "Leadership narrative, academic role, and institutional scope." },
     { to: "/career-governance", label: "Career", mobileLabel: "Career & Governance", desc: "Promotion evidence, governance work, and leadership architecture." },
     { to: "/capabilities", label: "Capabilities", mobileLabel: "Capabilities", desc: "Twelve domains of enterprise capability and strategic value." },
@@ -280,6 +281,7 @@ function PatchedFooter() {
             <ul>
               <li><window.Link to="/about">Executive profile</window.Link></li>
               <li><window.Link to="/career-governance">Career &amp; Governance</window.Link></li>
+              <li><window.Link to="/medical-education">Learning Medical Education System</window.Link></li>
               <li><window.Link to="/capabilities">Capability areas</window.Link></li>
               <li><window.Link to="/case-studies">Case studies</window.Link></li>
               <li><window.Link to="/library">Evidence library</window.Link></li>

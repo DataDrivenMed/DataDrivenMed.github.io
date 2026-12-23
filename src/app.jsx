@@ -15,6 +15,7 @@ function App() {
   const base = route.split("?")[0].split("#")[0];
   let page;
   if (base === "/" || base === "") page = <window.HomePage openArtifact={setActiveArt} />;
+  else if (base === "/medical-education") page = <window.MedicalEducationFramework route={route} />;
   else if (base.startsWith("/about")) page = <window.AboutPage />;
   else if (base.startsWith("/career-governance")) page = <window.CareerGovernancePage />;
   else if (base.startsWith("/capabilities")) page = <window.CapabilitiesPage />;

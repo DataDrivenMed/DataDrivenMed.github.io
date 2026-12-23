@@ -33,6 +33,8 @@
   ];
 
   var contentLayer = [
+    ["src/medical-education-portfolio.jsx", true],
+    ["src/medical-education-framework.jsx", true],
     ["src/final-content.jsx", true],
     ["src/humansim-epic-case-integration.js", false],
     ["src/final-accuracy-cleanup.js", false],
@@ -103,7 +105,7 @@
     attempt = attempt || 1;
     var response;
     try {
-      response = await fetch(path + "?final_candidate=governance-education-outcomes-2026-11-18-v3", {
+      response = await fetch(path + "?final_candidate=medical-education-portfolio-v3", {
         cache: attempt === 1 ? "force-cache" : "reload"
       });
     } catch (networkError) {

@@ -183,6 +183,7 @@ function CareerGovernancePage() {
 
   return (
     <main className="page-enter career-page">
+      <window.MedicalEducationPortfolio.Governance />
       <section className="career-hero">
         <div className="container">
           <Eyebrow light>Career &amp; Governance</Eyebrow>
@@ -197,6 +198,7 @@ function CareerGovernancePage() {
           </div>
         </div>
       </section>
+
 
       <section className="career-light career-snapshot">
         <div className="container career-grid4">
