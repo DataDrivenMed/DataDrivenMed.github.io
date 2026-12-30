@@ -163,13 +163,11 @@
     const reset = () => { setCat('all'); setAud('all'); setFeatured(false); setConfid(false); setQ(''); setDepth('all'); };
 
     return <main className="page-enter">
-      <window.MedicalEducationPortfolio.Evidence openArtifact={openArtifact} />
       <div className="lib-dark-header"><div className="container">
         <div className="eyebrow" style={{color:'var(--gold)'}}><span className="dot" style={{background:'var(--gold)'}}></span>Evidence Library · {all.length} records indexed</div>
         <h1>The evidence<br/>library.</h1>
         <p>A career evidence register across twelve capability areas. Start with the selected signature work, then use the complete record and filters below for the full depth of evidence.</p>
       </div></div>
-
 
       <section className="signature-library-section"><div className="container">
         <div className="signature-library-intro">

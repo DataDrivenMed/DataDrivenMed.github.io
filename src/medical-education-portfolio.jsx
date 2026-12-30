@@ -1,5 +1,4 @@
 (function () {
-  const framework = "/medical-education";
   const capabilities = [
     ["Student assessment", "Formative and summative assessment, interpretation of local and standardized examinations, direct observation, and simulation-based performance assessment."],
     ["MD program evaluation", "Course and clerkship review, student feedback, quantitative and qualitative evidence, and comparability across campuses and training sites."],
@@ -24,24 +23,8 @@
         <div className="container">
           <div className="meded-intro">
             <div><p className="meded-label">{label}</p><h2 id={id + "-title"}>{heading}</h2></div>
-            <window.Link className="btn gold" to={framework}>Medical Education Framework</window.Link>
           </div>
           {children}
-        </div>
-      </section>
-    );
-  }
-
-  function HomeFeature() {
-    return (
-      <section className="meded-home-feature" aria-labelledby="meded-home-title">
-        <div className="container meded-intro">
-          <div>
-            <p className="meded-label">Medical education leadership</p>
-            <h2 id="meded-home-title">Assessment, accreditation and educational informatics</h2>
-            <p>MD program evaluation, learner outcomes, curriculum governance and continuous improvement.</p>
-          </div>
-          <window.Link className="btn gold" to={framework}>Explore the framework</window.Link>
         </div>
       </section>
     );
@@ -104,5 +87,5 @@
     );
   }
 
-  window.MedicalEducationPortfolio = { HomeFeature, Profile, Governance, Capabilities, Evidence };
+  window.MedicalEducationPortfolio = { Profile, Governance, Capabilities, Evidence };
 })();

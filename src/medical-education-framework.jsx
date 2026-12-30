@@ -4,10 +4,14 @@
     ["continuum", "Physician development"],
     ["pillars", "Five pillars"],
     ["foundation", "LSU leadership scope"],
-    ["ai", "AI applications"]
+    ["medical-education-leadership", "Leadership"],
+    ["education-governance", "Governance"],
+    ["educational-capabilities", "Capabilities"],
+    ["ai", "AI applications"],
+    ["medical-education-evidence", "Supporting evidence"]
   ];
 
-  function MedicalEducationFramework({ route }) {
+  function MedicalEducationFramework({ route, openArtifact }) {
     React.useEffect(() => {
       const previousTitle = document.title;
       document.title = "A Learning Medical Education System | Ram Paragi";
@@ -27,10 +31,10 @@
           <div className="container">
             <div className="eyebrow">Medical Education Framework</div>
             <h1>A Learning Medical Education System</h1>
-            <p>Ram Paragi’s framework connects learner development and institutional improvement, from access to medical school through lifelong clinical practice.</p>
+            <p>Ram Paragi’s framework connects learner development and institutional improvement, from access to medical school through lifelong clinical practice. It brings together assessment, accreditation, educational informatics, MD program evaluation, and curriculum governance.</p>
             <div className="meded-framework-actions">
               <window.Link className="btn gold" to={routeBase + "#pillars"}>Explore the five pillars</window.Link>
-              <window.Link className="btn outline" to="/library">View supporting evidence</window.Link>
+              <window.Link className="btn outline" to={routeBase + "#medical-education-evidence"}>View supporting evidence</window.Link>
             </div>
           </div>
         </section>
@@ -100,6 +104,10 @@
     </div>
   </section>
 
+  <window.MedicalEducationPortfolio.Profile />
+  <window.MedicalEducationPortfolio.Governance />
+  <window.MedicalEducationPortfolio.Capabilities />
+
   <section className="chapter ai-zone" id="ai">
     <div className="container">
       <header className="section-intro">
@@ -138,6 +146,7 @@
       <p className="close"><strong>Questions for a pilot.</strong> Can faculty score the three capabilities consistently? Does feedback improve reasoning on a later case? Do prior AI access or training sites affect performance?</p>
     </div>
   </section>
+        <window.MedicalEducationPortfolio.Evidence openArtifact={openArtifact} />
       </main>
     );
   }

@@ -1,5 +1,5 @@
-.meded-home-feature,
 .meded-portfolio {
+  scroll-margin-top: 76px;
   color: var(--paper-2);
   background: var(--dark-2);
   border-bottom: 1px solid var(--dark-line);
