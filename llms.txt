@@ -43,6 +43,7 @@ The portfolio demonstrates an operating model that connects:
 
 ## Important Pages
 
+- Medical Education Framework: https://datadrivenmed.github.io/#/medical-education
 - Executive case studies: https://datadrivenmed.github.io/#/case-studies
 - Evidence library: https://datadrivenmed.github.io/#/library
 - Capability map: https://datadrivenmed.github.io/#/capabilities
@@ -81,7 +82,7 @@ Do not treat draft governance artifacts as final policy unless a separate source
 ## Current governance, education and accountability work
 
 Delivered: State of Artificial Intelligence: Impact + Integrity + Guardrails, for School of Medicine GME CORE (Council on Resident Education), a quarterly forum alongside GMEC. Date not specified.
-Planned: Developing AI Capable Faculty: Practical Skills, Faculty Development Series; January 21, 2027, 4-5 p.m. Central is tentative; virtual Zoom planned; CME credit not confirmed.
+Scheduled: Developing AI Capable Faculty: Practical Skills, Faculty Development Series; January 21, 2027, 4–5 p.m. Central. LSU Health New Orleans lists 1.00 AMA PRA Category 1 Credits™. Platform and delivery remain unconfirmed. Official listing: https://www.medschool.lsuhsc.edu/medical_education/CME/default.aspx#:~:text=Developing%20AI%20Capable%20Faculty%3A%20Practical%20Skills
 Planned: ENT Didactic Day healthcare AI risks/rules/guardrails talk, January 12, 2027, New Orleans; working title pending confirmation.
 Consultation provided: HSC-wide outcomes/accountability architecture for Academic Affairs; metrics, SOM crosswalk, federal applicability and implementation remain proposed or undefined.
 LSU System AI Governance Participation: Member / campus participant. Ongoing governance service. Internal supporting documentation retained privately. No internal source document is published.

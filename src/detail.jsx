@@ -242,7 +242,11 @@ function SourceEvidenceSnapshot({ artifact }) {
     return <p style={{ color: "var(--muted)" }}>Loading evidence details...</p>;
   }
 
-  if (state.status === "error" || state.status === "missing") {
+  if (state.status === "missing") {
+    return <p style={{ color: "var(--muted)" }}>This record is presented as a public portfolio summary; no additional source excerpt is available here.</p>;
+  }
+
+  if (state.status === "error") {
     return (
       <div>
         <p style={{ color: "var(--muted)" }}>
@@ -417,7 +421,7 @@ function ArtifactDetail({ artifact, onClose }) {
                 ) : (
                   <>
                     <p style={{ color: "var(--muted)", marginBottom: 16 }}>
-                      Selected evidence from the underlying artifact record, shown here so reviewers can understand the work without opening another page.
+                      {sourceUrlForArtifact(artifact) ? "Selected evidence from the underlying artifact record, shown here so reviewers can understand the work without opening another page." : "Public summary of the work and its institutional value."}
                     </p>
                     <SourceEvidenceSnapshot artifact={artifact} />
                   </>

@@ -85,8 +85,8 @@
     "id": "ev-faculty-ai-practical-2027",
     "title": "Developing AI Capable Faculty: Practical Skills",
     "category": "faculty-affairs",
-    "role": "Planned faculty-development presenter",
-    "summary": "Planned interactive session in the Faculty Development Series, Designing Your 2027 with Purpose and Intention, focused on practical generative AI skills for teaching, research and administrative work.",
+    "role": "Scheduled faculty-development presenter",
+    "summary": "Scheduled interactive session in the Faculty Development Series, Designing Your 2027 with Purpose and Intention, focused on practical generative AI skills for teaching, research and administrative work.",
     "strategic": "Connects responsible AI governance with practical faculty capability development. Session delivery, toolkit distribution and learning outcomes remain prospective.",
     "skills": [
       "Faculty AI capability development",
@@ -116,20 +116,21 @@
     "publicDocument": true,
     "sourceFile": "ev-faculty-ai-practical-2027.md",
     "cleanFile": "ev-faculty-ai-practical-2027.md",
-    "liveUrl": null,
+    "liveUrl": "https://www.medschool.lsuhsc.edu/medical_education/CME/default.aspx#:~:text=Developing%20AI%20Capable%20Faculty%3A%20Practical%20Skills",
+    "liveLabel": "View LSU CME calendar",
     "fullArtifactUrl": "artifact.html?file=ev-faculty-ai-practical-2027.md&id=ev-faculty-ai-practical-2027",
     "fullArtifactLabel": "Read public evidence summary",
     "fullArtifactNote": "Public summary only. Status and evidence limitations are stated in the record.",
-    "evidenceStrength": "Planned session; January 21, 2027 tentative",
+    "evidenceStrength": "Scheduled January 21, 2027; LSU lists 1.00 CME credit",
     "statusLabels": [
       {
         "key": "draft",
-        "label": "Planned session; January 21, 2027 tentative"
+        "label": "Scheduled January 21, 2027; LSU lists 1.00 CME credit"
       }
     ],
     "entriesIntro": "Scope, status and evidence boundaries",
     "entries": [
-      "Proposed logistics: Thursday, January 21, 2027, 4:00-5:00 p.m. Central; virtual via Zoom. The date remains tentative. CME Zoom is preferred, but platform arrangements and CME accreditation or credit have not been confirmed.",
+      "Scheduled: Thursday, January 21, 2027, 4:00–5:00 p.m. Central. LSU Health New Orleans lists 1.00 AMA PRA Category 1 Credits™ for this activity. Platform arrangements are not confirmed.",
       "Planned format: live demonstrations and guided exercises using Microsoft 365 Copilot or comparable tools, with clear objectives, relevant context, constraints, iterative refinement and critical evaluation of outputs. A reusable prompt and example toolkit is planned, not represented as already delivered.",
       "Learning objective 1: identify an appropriate task in teaching, research or administration where generative AI may be useful, and define the intended outcome.",
       "Learning objective 2: apply structured prompting techniques, including clear instructions, relevant context and constraints, to generate and refine AI-assisted work products using Microsoft 365 Copilot or comparable tools.",
@@ -138,7 +139,7 @@
     ],
     "detailData": {
       "approach": [
-        "Proposed logistics: Thursday, January 21, 2027, 4:00-5:00 p.m. Central; virtual via Zoom. The date remains tentative. CME Zoom is preferred, but platform arrangements and CME accreditation or credit have not been confirmed.",
+        "Scheduled: Thursday, January 21, 2027, 4:00–5:00 p.m. Central. LSU Health New Orleans lists 1.00 AMA PRA Category 1 Credits™ for this activity. Platform arrangements are not confirmed.",
         "Planned format: live demonstrations and guided exercises using Microsoft 365 Copilot or comparable tools, with clear objectives, relevant context, constraints, iterative refinement and critical evaluation of outputs. A reusable prompt and example toolkit is planned, not represented as already delivered."
       ],
       "execution": [
@@ -409,7 +410,7 @@
  records.forEach(function(item){item.statusOverride=item.statusLabels;item.evidenceStrengthOverride=item.evidenceStrength;var i=window.ARTIFACTS.findIndex(function(a){return a&&a.id===item.id;});if(i>=0)window.ARTIFACTS[i]=item;else window.ARTIFACTS.push(item);});
  function cap(id,short,skills){var c=(window.CAPABILITIES||[]).find(function(x){return x.id===id;});if(c){c.short=short;c.skills=Array.from(new Set(skills.concat(c.skills||[])));}}
  cap("ai-governance","School-level AI policy development, cross-campus LSU System governance participation, and delivered or planned AI education for program leadership, faculty and clinical departments.",["AI policy development","Cross-campus governance","GME AI education","Clinical AI guardrails","Faculty AI literacy"]);
- cap("faculty-affairs","Evaluation infrastructure, mentoring, climate and institutional culture work, with a planned practical faculty AI capability-development session.",["Faculty AI capability development","Evaluation infrastructure","Mentoring evaluation","Climate analytics","Responsible AI"]);
+ cap("faculty-affairs","Evaluation infrastructure, mentoring, climate and institutional culture work, with a scheduled practical faculty AI capability-development session.",["Faculty AI capability development","Evaluation infrastructure","Mentoring evaluation","Climate analytics","Responsible AI"]);
  cap("analytics","Predictive modeling, executive dashboards and institutional data architecture, extended through advisory work on HSC-wide outcomes and accountability design.",["Institutional effectiveness","Outcomes architecture","Accreditation crosswalks","Predictive modeling","Executive dashboards"]);
  function connect(num,ids){var c=(window.FINAL_EXECUTIVE_CASES||[]).find(function(x){return x.num===num;});if(c)c.evidence=Array.from(new Set((c.evidence||[]).concat(ids)));}
  connect("03",["ev-hsc-outcomes-accountability"]);connect("05",["ev-ai-system","ev-hsc-outcomes-accountability"]);connect("08",["ev-hsc-outcomes-accountability"]);connect("09",["ev-gme-core-ai-talk","ev-faculty-ai-practical-2027","ev-ent-ai-guardrails-2027"]);

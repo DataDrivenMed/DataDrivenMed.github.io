@@ -105,7 +105,7 @@
     attempt = attempt || 1;
     var response;
     try {
-      response = await fetch(path + "?final_candidate=medical-education-portfolio-v4", {
+      response = await fetch(path + "?final_candidate=medical-education-portfolio-v5", {
         cache: attempt === 1 ? "force-cache" : "reload"
       });
     } catch (networkError) {

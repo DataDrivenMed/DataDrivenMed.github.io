@@ -7,11 +7,10 @@
     ["medical-education-leadership", "Leadership"],
     ["education-governance", "Governance"],
     ["educational-capabilities", "Capabilities"],
-    ["ai", "AI applications"],
-    ["medical-education-evidence", "Supporting evidence"]
+    ["ai", "AI applications"]
   ];
 
-  function MedicalEducationFramework({ route, openArtifact }) {
+  function MedicalEducationFramework({ route }) {
     React.useEffect(() => {
       const previousTitle = document.title;
       document.title = "A Learning Medical Education System | Ram Paragi";
@@ -19,7 +18,8 @@
     }, []);
 
     React.useEffect(() => {
-      const sectionId = route.split("#")[1];
+      const requestedSection = route.split("#")[1];
+      const sectionId = requestedSection === "medical-education-evidence" ? "foundation" : requestedSection;
       if (sections.some(([id]) => id === sectionId)) {
         document.getElementById(sectionId)?.scrollIntoView({ block: "start" });
       }
@@ -34,7 +34,7 @@
             <p>Ram Paragi’s framework connects learner development and institutional improvement, from access to medical school through lifelong clinical practice. It brings together assessment, accreditation, educational informatics, MD program evaluation, and curriculum governance.</p>
             <div className="meded-framework-actions">
               <window.Link className="btn gold" to={routeBase + "#pillars"}>Explore the five pillars</window.Link>
-              <window.Link className="btn outline" to={routeBase + "#medical-education-evidence"}>View supporting evidence</window.Link>
+              <window.Link className="btn outline" to={routeBase + "#foundation"}>Explore LSU leadership scope</window.Link>
             </div>
           </div>
         </section>
@@ -92,14 +92,14 @@
           <div><dt>70+</dt><dd>GME programs across training sites</dd></div>
           <div><dt>90+</dt><dd>Cataloged institutional data sources</dd></div>
         </dl>
-        <article className="scope-row"><h3>UME &amp; curriculum governance</h3><div><p>Curriculum and course evaluation, student feedback, local exams, NBME and USMLE outcomes, and longitudinal reporting across New Orleans, Baton Rouge, and Lafayette.</p>
+        <article className="scope-row"><h3>UME &amp; curriculum governance</h3><div><p>Curriculum and course evaluation, student feedback, local exams, NBME and USMLE outcomes, specialty choice and residency match, and longitudinal reporting across New Orleans, Baton Rouge, and Lafayette. Assessment design and consultation support learner feedback and performance-based evaluation.</p>
           <details><summary>View the six committees</summary><ul>
             <li>Curriculum Steering Committee</li><li>Curriculum Renewal Committee</li><li>Course Evaluation Committee</li><li>Academic Standards Committee</li><li>Preclerkship Course Director Committee</li><li>Clerkship Director Committee</li>
           </ul></details></div></article>
-        <article className="scope-row"><h3>GME &amp; sponsoring institution</h3><p>Annual Program Evaluations, resident and fellow assessment, and program review. Annual Institutional Review, ACGME survey and citation monitoring, and reporting across programs and training sites.</p></article>
-        <article className="scope-row"><h3>Accreditation &amp; schoolwide CQI</h3><p>Dean’s Office coordination of LCME readiness, self-study evidence, element monitoring, and follow-up across assigned academic owners. SACSCOC institutional data support and strategic plan measures.</p></article>
-        <article className="scope-row"><h3>Educational data &amp; reporting</h3><p>Admissions-to-outcomes analysis, longitudinal educational reporting, data definitions, and dashboards for academic review. Coordination with data owners and IT across institutional domains.</p></article>
-        <article className="scope-row"><h3>Simulation, CME &amp; faculty development</h3><p>Center for Advanced Learning and Simulation (CALS), simulation assessment and debriefing, continuing medical education evaluation, and ACCME evidence support. Faculty development, responsible AI policy work across UME and GME, and medical education scholarship.</p></article>
+        <article className="scope-row"><h3>GME &amp; sponsoring institution</h3><p>Annual Program Evaluations, resident and fellow assessment, and program review. Annual Institutional Review, ACGME survey and citation monitoring, complement and rotation data, and reporting across programs and training sites.</p></article>
+        <article className="scope-row"><h3>Accreditation &amp; schoolwide CQI</h3><p>Dean’s Office coordination of LCME DCI, self-study evidence, site-visit readiness, element monitoring, and follow-up across assigned academic owners. Institutional data-response and analysis support to the designated SACSCOC liaison, and strategic plan measures.</p></article>
+        <article className="scope-row"><h3>Educational data &amp; reporting</h3><p>Admissions-to-outcomes analysis, longitudinal educational reporting, data definitions, and dashboards for academic review. Developed a longitudinal educational database spanning programs, faculty, residents, fellows, students and practicing physicians, with the goal of connecting educational performance to downstream outcomes. Coordination with data owners and IT across institutional domains.</p></article>
+        <article className="scope-row"><h3>Simulation, CME &amp; faculty development</h3><p>Center for Advanced Learning and Simulation (CALS), simulation assessment and debriefing, continuing medical education evaluation, and ACCME evidence support. Faculty development, responsible AI policy work across UME and GME, and medical education scholarship. Scheduled faculty workshop: <strong>Developing AI Capable Faculty: Practical Skills</strong>, January 21, 2027, 4–5 p.m. Central. <a href="https://www.medschool.lsuhsc.edu/medical_education/CME/default.aspx#:~:text=Developing%20AI%20Capable%20Faculty%3A%20Practical%20Skills" target="_blank" rel="noopener noreferrer">LSU’s CME calendar</a> lists 1.00 AMA PRA Category 1 Credits™.</p></article>
       </div>
     </div>
   </section>
@@ -146,7 +146,6 @@
       <p className="close"><strong>Questions for a pilot.</strong> Can faculty score the three capabilities consistently? Does feedback improve reasoning on a later case? Do prior AI access or training sites affect performance?</p>
     </div>
   </section>
-        <window.MedicalEducationPortfolio.Evidence openArtifact={openArtifact} />
       </main>
     );
   }

@@ -2,21 +2,23 @@
 id: ev-faculty-ai-practical-2027
 title: "Developing AI Capable Faculty: Practical Skills"
 category: "Faculty Affairs & Institutional Culture"
-portfolio_role: "Planned faculty-development presenter"
-publication_status: "Planned session; January 21, 2027 tentative"
+portfolio_role: "Scheduled faculty-development presenter"
+publication_status: "Scheduled January 21, 2027; LSU lists 1.00 CME credit"
 ---
 
 # Developing AI Capable Faculty: Practical Skills
 
-**Source evidence excerpt:** Planned interactive session in the Faculty Development Series, Designing Your 2027 with Purpose and Intention, focused on practical generative AI skills for teaching, research and administrative work.
+**Source evidence excerpt:** Scheduled interactive session in the Faculty Development Series, Designing Your 2027 with Purpose and Intention, focused on practical generative AI skills for teaching, research and administrative work.
 
 ## Role and status
 
-Planned faculty-development presenter. Planned session; January 21, 2027 tentative.
+Scheduled faculty-development presenter. January 21, 2027; LSU lists 1.00 CME credit.
 
 ## Scope and evidence
 
-Proposed logistics: Thursday, January 21, 2027, 4:00-5:00 p.m. Central; virtual via Zoom. The date remains tentative. CME Zoom is preferred, but platform arrangements and CME accreditation or credit have not been confirmed.
+Scheduled: Thursday, January 21, 2027, 4:00–5:00 p.m. Central. LSU Health New Orleans lists 1.00 AMA PRA Category 1 Credits™ for this activity. Platform arrangements are not confirmed.
+
+Official listing: [LSU Health New Orleans CME calendar](https://www.medschool.lsuhsc.edu/medical_education/CME/default.aspx#:~:text=Developing%20AI%20Capable%20Faculty%3A%20Practical%20Skills).
 
 Planned format: live demonstrations and guided exercises using Microsoft 365 Copilot or comparable tools, with clear objectives, relevant context, constraints, iterative refinement and critical evaluation of outputs. A reusable prompt and example toolkit is planned, not represented as already delivered.
 
@@ -30,4 +32,4 @@ Connects responsible AI governance with practical faculty capability development
 
 ## Evidence boundary
 
-This record reflects presenter-supplied information. Planned sessions are not represented as delivered. No attendance, satisfaction, learning gains, CME credit, institutional adoption or implementation outcome is claimed without supporting evidence.
+This record combines presenter-supplied information with the public LSU CME calendar. A scheduled session is not represented as delivered. The calendar lists the activity credit; no attendance, credit earned, satisfaction, learning gains, institutional adoption or implementation outcome is claimed.

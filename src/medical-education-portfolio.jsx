@@ -7,16 +7,6 @@
     ["Education research", "Evaluation design, simulation assessment research, rater agreement, faculty development, and scholarly dissemination."]
   ];
 
-  const collection = [
-    ["ev-education-outcomes", "Student assessment and MD outcomes"],
-    ["ev-learner-assessment-consult", "Assessment design and consultation"],
-    ["ev-longitudinal-education-db", "Educational informatics"],
-    ["ev-lcme-dci-selfstudy", "LCME readiness"],
-    ["ev-sacscoc", "Institutional accreditation"],
-    ["ev-group-journal-publications", "Simulation and education scholarship"],
-    ["ev-acgme-ape-surveys", "GME evaluation"]
-  ];
-
   function Section({ id, label, heading, children }) {
     return (
       <section className="meded-portfolio" id={id} aria-labelledby={id + "-title"}>
@@ -70,22 +60,5 @@
     );
   }
 
-  function Evidence({ openArtifact }) {
-    const artifacts = new Map(window.ARTIFACTS.map(artifact => [artifact.id, artifact]));
-    return (
-      <Section id="medical-education-evidence" label="Featured evidence collection" heading="Medical education assessment and evaluation">
-        <ul className="meded-evidence">
-          {collection.map(([id, category]) => {
-            const artifact = artifacts.get(id);
-            if (!artifact) return null;
-            return <li key={id}><button type="button" onClick={() => openArtifact(artifact)}>
-              <span>{category}</span><strong>{artifact.title}</strong>
-            </button></li>;
-          })}
-        </ul>
-      </Section>
-    );
-  }
-
-  window.MedicalEducationPortfolio = { Profile, Governance, Capabilities, Evidence };
+  window.MedicalEducationPortfolio = { Profile, Governance, Capabilities };
 })();
